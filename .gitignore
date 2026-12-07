@@ -1,0 +1,16 @@
+# C++ build artifacts
+*.exe
+*.o
+*.obj
+*.out
+*.pdb
+*.ilk
+
+# Java & IntelliJ IDEA
+*.class
+*.jar
+*.iml
+.idea/
+out/
+build/
+target/
